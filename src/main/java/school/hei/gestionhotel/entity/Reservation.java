@@ -4,14 +4,12 @@ import java.time.LocalDate;
 import java.util.Objects;
 
 public class Reservation {
-    private String clientName;
-    private String clientPhoneNumber;
-    private String clientEmail;
-    private int roomNumber;
-    private String roomDescription;
-    private LocalDate reservationDate;
-
-    public Reservation() {}
+    private final String clientName;
+    private final String clientPhoneNumber;
+    private final String clientEmail;
+    private final int roomNumber;
+    private final String roomDescription;
+    private final LocalDate reservationDate;
 
     public Reservation(String clientName, String clientPhoneNumber, String clientEmail, int roomNumber, String roomDescription, LocalDate reservationDate) {
         this.clientName = clientName;
@@ -26,48 +24,24 @@ public class Reservation {
         return clientName;
     }
 
-    public void setClientName(String clientName) {
-        this.clientName = clientName;
-    }
-
     public String getClientPhoneNumber() {
         return clientPhoneNumber;
-    }
-
-    public void setClientPhoneNumber(String clientPhoneNumber) {
-        this.clientPhoneNumber = clientPhoneNumber;
     }
 
     public String getClientEmail() {
         return clientEmail;
     }
 
-    public void setClientEmail(String clientEmail) {
-        this.clientEmail = clientEmail;
-    }
-
     public int getRoomNumber() {
         return roomNumber;
-    }
-
-    public void setRoomNumber(int roomNumber) {
-        this.roomNumber = roomNumber;
     }
 
     public String getRoomDescription() {
         return roomDescription;
     }
 
-    public void setRoomDescription(String roomDescription) {
-        this.roomDescription = roomDescription;
-    }
-
     public LocalDate getReservationDate() {
         return reservationDate;
-    }
-
-    public void setReservationDate(LocalDate reservationDate) {
-        this.reservationDate = reservationDate;
     }
 
     @Override
